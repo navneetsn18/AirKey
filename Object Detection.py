@@ -18,6 +18,7 @@ font = cv2.FONT_HERSHEY_SIMPLEX
 
 # Loop up
 print("[Info] Camera started...")
+print("[Info] Session started...")
 while True:
     # Grab image frame
     ret, img = cam.read()
@@ -32,7 +33,11 @@ while True:
     maskClose = cv2.morphologyEx(maskOpen, cv2.MORPH_CLOSE, kernelClose)
 
     # Find Contor and draw it
-    _, conts, h = cv2.findContours(maskClose, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+    major = cv2.__version__.split('.')[0]
+    if major == '3':
+        _, conts, h = cv2.findContours(maskClose, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+    else:
+        conts, h = cv2.findContours(maskClose, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
     cv2.drawContours(img,conts,-1,(255,0,0),3)
 
     # Draw a rectangle over the contor
@@ -53,6 +58,8 @@ while True:
     if (key == 27):
         break
 # Destoying windows
+print("[Info] Camera Stopped...")
+print("[Info] Session Stopped...")
 cam.release()
 cv2.destroyAllWindows() 
 for i in range (1,5):
