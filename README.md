@@ -1,6 +1,8 @@
 # AirKey
 
 ## Tasks
+
+- [x] Create Object detection on color objects
 - [ ] Create mouse
 - [ ] Create Gesture
 - [ ] Create Virtual Keyboard
