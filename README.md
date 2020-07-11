@@ -1,5 +1,12 @@
 # AirKey
 
+## Tasks
+- [] Create mouse
+- [] Create Gesture
+- [] Create Virtual Keyboard
+- [] Create keyboard gestures
+- [] Create voice switch
+
 ## About AirKey 
 
 ## :innocent: Motivation
