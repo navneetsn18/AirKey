@@ -46,9 +46,12 @@ while True:
     cv2.imshow("Green Mask",mask)
     cv2.imshow("Green Mask Open",maskOpen)
     cv2.imshow("Green Mask Close",maskClose)
+
+    # check if pressed key if esc
     key = cv2.waitKey(10) & 0xff
+    # if key is escape destroy all windows
     if (key == 27):
         break
-
+# Destoying windows
 cam.release()
 cv2.destroyAllWindows() 
