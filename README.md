@@ -3,8 +3,8 @@
 ## Tasks
 
 - [x] Create Object detection on color objects
-- [ ] Create mouse
-- [ ] Create Gesture
+- [x] Create mouse
+- [x] Create Gesture
 - [ ] Create Virtual Keyboard
 - [ ] Create keyboard gestures
 - [ ] Create voice switch
